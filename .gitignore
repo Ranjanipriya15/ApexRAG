@@ -1,0 +1,15 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Testing and temporary files
+.pytest_cache/
+*.log
